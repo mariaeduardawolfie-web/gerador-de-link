@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Fardo do Homem Branco | História Colonial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <!-- Header -->
+  <header class="header">
+    <h1 id="titulo" class="titulo-principal"></h1>
+    <div class="subtitulo">Século XIX - Imperialismo Europeu</div>
+  </header>
+
+  <div class="imagem-canto resumo-canto" id="imagemResumo">
+    <div class="img-container">
+      <img src="img.jpeg" alt="Colonização Europeia" loading="lazy">
+      <div class="img-overlay">
+        <span class="play-icon">📜</span>
+      </div>
+      <div class="img-glow"></div>
+    </div>
+  </div>
+
+  <div class="imagem-canto poema-canto-resumo" id="imagemPoema">
+    <div class="img-container">
+      <img src="R.jpg" alt="O Fardo do Homem Branco" loading="lazy">
+      <div class="img-overlay">
+        <span class="play-icon">✒️</span>
+      </div>
+      <div class="img-glow"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="resumo">
+    <button class="close-btn" id="closeResumo" aria-label="Fechar">&times;</button>
+    <div class="modal-header">
+      <h2 id="tituloResumo">Resumo Completo</h2>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+    <div class="conteudo" id="conteudoResumo"></div>
+  </div>
+
+  <div class="modal poema-modal" id="poema">
+    <button class="close-btn" id="closePoema" aria-label="Fechar">&times;</button>
+    <div class="modal-header">
+      <h2 id="tituloPoema">O Fardo do Homem Branco</h2>
+      <div class="progress-bar">
+        <div class="progress-fill poema-progress" id="progressPoema"></div>
+      </div>
+    </div>
+    <div class="conteudo poema-conteudo" id="conteudoPoema"></div>
+  </div>
+
+  <!-- Overlay -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
